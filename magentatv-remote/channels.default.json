@@ -1,0 +1,268 @@
+[
+ {
+  "num": 1,
+  "name": "Das Erste",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 2,
+  "name": "ZDF",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 3,
+  "name": "RTL",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 4,
+  "name": "SAT.1",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 5,
+  "name": "ProSieben",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 6,
+  "name": "VOX",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 7,
+  "name": "kabel eins",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 8,
+  "name": "RTLZWEI",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 9,
+  "name": "3sat",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 10,
+  "name": "arte",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 11,
+  "name": "ZDFneo",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 12,
+  "name": "ONE",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 13,
+  "name": "phoenix",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 14,
+  "name": "tagesschau24",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 15,
+  "name": "ZDFinfo",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 16,
+  "name": "KiKA",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 17,
+  "name": "n-tv",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 18,
+  "name": "WELT",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 19,
+  "name": "sixx",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 20,
+  "name": "SUPER RTL",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 21,
+  "name": "DMAX",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 22,
+  "name": "TLC",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 23,
+  "name": "ProSieben MAXX",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 24,
+  "name": "SAT.1 Gold",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 25,
+  "name": "Tele 5",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 26,
+  "name": "NITRO",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 27,
+  "name": "RTLup",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 28,
+  "name": "Kabel Eins Doku",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 29,
+  "name": "BR",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 30,
+  "name": "WDR",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 31,
+  "name": "NDR",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 32,
+  "name": "SWR",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 33,
+  "name": "HR",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 34,
+  "name": "MDR",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 35,
+  "name": "rbb",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 36,
+  "name": "Sport1",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 37,
+  "name": "Eurosport 1",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ },
+ {
+  "num": 38,
+  "name": "Comedy Central",
+  "epgId": "",
+  "show": true,
+  "replay": true
+ }
+]
